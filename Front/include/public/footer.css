@@ -1,0 +1,120 @@
+footer >div:first-child {
+    background-color: #f2f2f2;
+    padding: 80px;
+    margin-top: 90px;
+    text-align: center;
+}
+
+footer > div:first-child>p {
+    margin-bottom: 62px;
+    font-weight: 600;
+    font-size: 33px;
+    text-transform: uppercase;
+    color: #585973;
+}
+
+.myfirstf {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    margin-top: 50px;
+
+}
+#lesicones {
+    text-align: center;
+    max-width: 1311px !important;
+    margin: 50px auto !important;
+}
+
+.footer {
+    background-color: #333a40;
+    padding: 50px;
+}
+.footer > article:first-child {
+    text-align: center;
+}
+
+.footer > article:nth-child(2) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    margin-top: 50px;
+    max-width: 1311px;
+    margin: 0 auto;
+}
+
+#lesicones{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    margin-top: 50px;
+}
+
+.myfirstf {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    margin-top: 50px;
+    max-width: 1311px;
+    margin: 0 auto;
+}
+.txt {
+    font-weight: 700;
+}
+.txt2 {
+    font-size: 13px;
+}
+
+.footer > article:first-child {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+.footer > article:first-child>a {
+    margin-left: 20px;
+    font-size: 37px;
+    color: white;
+}
+
+.footer > article:first-child>a:hover {
+    color: #ed4a72;
+}
+.txtfooter {
+    color: white;
+    font-family: 'Montserrat';
+    font-weight: 600;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+.txtfooter::after {
+    width: 50px;
+    height: 1px;
+    background: rgba(233, 102, 49, 1);
+    content: '';
+    display: block;
+    position: relative;
+    margin-top: 10px;
+}
+.footer>article>div>ul>li>a {
+    text-decoration: none;
+    font-family: 'Lato';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: white;
+    display: contents;
+}
+.footer>article>div>ul {
+    padding: 0px;
+}
+
+ul {
+    list-style: none;
+}
+

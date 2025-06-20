@@ -1,0 +1,123 @@
+/* Définition des couleurs */
+:root {
+    --main-color: #0a2659;
+    --bg-color: #f4f4f9;
+    --input-color: #e2e2e2;
+    --btn-hover-color: #094085;
+}
+#mybtn{
+    width: 100%;
+}
+/* Style global */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--bg-color);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Conteneur du formulaire */
+.container ,.container-sm {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 598px !important;
+    max-width: 400px;
+
+}
+
+/* Titre du formulaire */
+h2 {
+    text-align: center;
+    color: var(--main-color);
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Style des labels */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: var(--main-color);
+}
+
+/* Style des champs de saisie */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid var(--input-color);
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: var(--input-color);
+}
+
+/* Style du bouton de soumission */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--main-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Effet au survol du bouton */
+button:hover {
+    background-color: var(--btn-hover-color);
+}
+
+/* Message d'erreur */
+.error-message {
+    color: red;
+    font-size: 14px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Lien */
+a {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: var(--main-color);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Lien au survol */
+a:hover {
+    text-decoration: underline;
+}
+/*************/
+.success-message {
+    background-color: #4CAF50; /* Couleur de fond verte */
+    color: white; /* Texte en blanc */
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.error-message {
+    background-color: #f44336; /* Couleur de fond rouge */
+    color: white; /* Texte en blanc */
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+

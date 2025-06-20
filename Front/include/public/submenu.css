@@ -1,0 +1,36 @@
+    /* Style de base du sous-menu */
+    .nav-item {
+        position: relative;
+    }
+
+    .sub-menu {
+        display: none;
+        position: absolute;
+        top: 100%; /* En dessous du menu parent */
+        left: 0;
+        background-color: white;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        z-index: 1000;
+        min-width: 160px;
+    }
+
+    .sub-menu li a {
+        display: block;
+        padding: 10px 15px;
+        color: #333;
+        text-decoration: none;
+        white-space: nowrap;
+        text-align: left;
+    }
+
+    .sub-menu li a:hover {
+        background-color: #f0f0f0;
+    }
+
+    /* Affichage du sous-menu au hover */
+    .nav-item:hover .sub-menu {
+        display: block;
+    }
